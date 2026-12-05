@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dasu · Documentos financeiros com IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== LOGIN / RECUPERAÇÃO ===================== -->
+  <main id="auth-view" class="auth" hidden>
+    <section class="auth-aside">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg aria-hidden="true" class="icon" viewBox="0 0 18 18" fill="none"><path d="M3 3h12v4H7v2h7v3H7v2h8v1H3V3Z" fill="currentColor" /></svg>
+        </div>
+        <span class="brand-name">DASU</span>
+      </div>
+      <div class="auth-aside-body">
+        <p class="eyebrow">Documentos financeiros com IA</p>
+        <h1 class="auth-aside-title">Informação confiável para decisões mais rápidas.</h1>
+        <p class="auth-aside-text">Envie, acompanhe e valide documentos em um fluxo simples, seguro e organizado.</p>
+        <div class="benefits" aria-label="Benefícios da plataforma">
+          <div class="benefit"><span class="benefit-num">01</span><p>Extração inteligente</p></div>
+          <div class="benefit"><span class="benefit-num">02</span><p>Revisão orientada</p></div>
+          <div class="benefit"><span class="benefit-num">03</span><p>Histórico centralizado</p></div>
+        </div>
+      </div>
+      <p id="auth-aside-footer" class="auth-aside-footer">Ambiente demonstrativo · Dasu</p>
+    </section>
+
+    <section class="auth-main">
+      <div class="auth-wrap">
+        <div class="auth-mobile-brand">
+          <div class="brand brand-on-dark">
+            <div class="brand-mark">
+              <svg aria-hidden="true" class="icon" viewBox="0 0 18 18" fill="none"><path d="M3 3h12v4H7v2h7v3H7v2h8v1H3V3Z" fill="currentColor" /></svg>
+            </div>
+            <span class="brand-name">DASU</span>
+          </div>
+        </div>
+        <div id="auth-card" class="auth-card"></div>
+        <p class="auth-legal">Ao entrar, você concorda com as políticas de acesso da organização.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== APLICAÇÃO ===================== -->
+  <div id="app-view" class="app" hidden>
+    <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+    <div id="sidebar-backdrop" class="backdrop" data-action="close-menu" hidden></div>
+    <aside id="main-navigation" class="sidebar"></aside>
+
+    <header class="mobile-bar">
+      <button type="button" class="icon-btn icon-btn-lg mobile-menu-btn" aria-label="Abrir menu" aria-controls="main-navigation" aria-expanded="false" data-action="open-menu" id="open-menu-btn"></button>
+      <span class="mobile-brand">DASU</span>
+      <div id="mobile-avatar" class="avatar avatar-light"></div>
+    </header>
+
+    <main id="main-content" class="main">
+      <div id="page-root" class="container" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
